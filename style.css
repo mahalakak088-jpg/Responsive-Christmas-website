@@ -1,0 +1,558 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+
+:root{
+    --red-color: rgba(235, 37, 48);
+}
+/* =================== HEADER SECTION STARTS======================== */
+.head{
+    height: 12vh;
+    width: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+}
+.nav-left{
+    /* height: 100%; */
+    /* width: 25%; */
+    /* border: 2px solid white; */
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+.nav-logo{
+    height: 25px;
+}
+.nav-link{
+    color: black;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-decoration: none;
+}
+.nav-link:hover{
+    color: var(--red-color);
+}
+/* ======================= HEADER SECTION ENDS =============================== */
+/* ======================= MAIN SECTION STARTS =============================== */
+/* SECTION SECTION STARTS */
+section{
+    height: 100vh;
+    width: 100%;
+    /* border: 2px solid red; */
+    color: black;
+        display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+
+}
+/* #Home{
+
+} */
+
+.home-left{
+    height: 70%;
+    width: 36%;
+    /* border: 2px solid blue; */
+}
+.home-img{
+    height: 400px;
+}
+.home-right{
+    height: 60%;
+    width: 40%;
+    /* border: 2px solid blue; */
+}
+.home-right h1{
+    color: black;
+    font-size: 50px;
+    font-family: Arial, sans-serif;
+}
+.home-right p{
+    color: grey;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+.home-right button{
+    background-color: var(--red-color);
+    color: white;
+    padding: 15px;
+    border-radius: 40px;
+    border: none;
+    font-size: 18px;
+}
+.sec-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.card-head{
+    /* border: 2px solid wheat; */
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+.cards{
+    /* border: 2px solid white; */
+    height: 70%;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.card{
+    width: 33%;
+    height: 90%;
+    /* border: 2px solid yellow; */
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.card p{
+    color: var(--text-color);
+    font-size: 18px;
+    color: grey;
+}
+.cardimg{
+    width: 100%;
+    height: 80%;
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.img{
+    height: 200px;
+    width: 200px;
+}
+/* ============================= ABOUT SECTION START====================== */
+
+.cel-left{
+    height: 60%;
+    width: 40%;
+    /* border: 2px solid blue; */
+}
+.cel-left h1{
+    color: black;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+}
+.cel-left p{
+    color: grey;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+.cel-left button{
+    background-color: var(--red-color);
+    color: white;
+    padding: 15px;
+    border-radius: 40px;
+    border: none;
+    font-size: 18px;
+}
+.cel-right{
+    height: 70%;
+    width: 36%;
+    /* border: 2px solid blue; */
+}
+.cel-img{
+    height: 500px;
+}
+/* ========================= GIFTS SECTION STARTS ======================== */
+#Gifts{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+.gift-head{
+    /* border: 2px solid wheat; */
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+.gift-cards{
+    /* border: 2px solid yellow; */
+    height: 80%;
+    width: 55%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    column-gap: 20px;
+}
+.gifts{
+    height: 50%;
+    width: 200px;
+    /* border: 2px solid red; */
+    box-shadow: rgb(224, 224, 224);
+    border-radius: 8px;
+}
+.gift-img{
+    height: 200px;
+}
+/* ======================= NEW SECTION STARTS ========================= */
+
+
+/* =============================== FOOTER SECTION STARTS =================================== */
+.message{
+    height: 40%;
+    width: 60%;
+    border-radius: 10px;
+    /* border: 2px solid blue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(202, 39, 56);
+}
+.message-left{
+      height: 100%;
+    width: 50%;
+    border-radius: 10px;
+    /* border: 2px solid blue; */
+    padding-top: 20px;
+}
+.message-left h1{
+    font-size: 33px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-left: 110px;
+}
+.btn-1{
+    background-color: white;
+    color: grey;
+    font-size: 16px;
+    margin-left: 110px;
+    padding: 15px;
+    padding-right: 25px;
+    border-radius: 30px;
+    border: none;
+}
+.btn-2{
+    margin-left: 110px;
+    font-size: 14px;
+    padding: 15px;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+.message-right{
+      height: 100%;
+    width: 50%;
+    border-radius: 10px;
+    padding-top: 20px;
+    /* border: 2px solid blue; */
+}
+.message-img{
+    height: 200px;
+    transform: skew(3)
+}
+
+
+#footer{
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+}
+
+
+.footer {
+    /* background: #111; */
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+    height: 40%;
+    width: 90%;
+    /* border: 2px solid yellow; */
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+.footer-col .logo {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    color: black;
+}
+
+.footer-col{
+    margin-top: 20px;
+    font-size: 18px;
+}
+.footer-col h4{
+    color: black;
+}
+.footer-col p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: grey;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: grey;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: var(--red-color);
+    padding-left: 5px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+    color: grey;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-size: 14px;
+    color: grey;
+}
+.Decorative{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.ornament{
+    height: 130px;
+}
+
+
+
+
+/* ================== MEDIA QUERY ================================ */
+/* ===================================== */
+/* EXTRA LARGE SCREENS (1400px and up) */
+/* ===================================== */
+@media (min-width: 1400px) {
+
+    .cards,
+    .gift-cards {
+        width: 60%;
+    }
+
+    .message {
+        width: 60%;
+    }
+}
+
+
+/* ===================================== */
+/* LARGE LAPTOPS (1200px - 1399px) */
+/* ===================================== */
+@media (min-width: 1200px) and (max-width: 1399px) {
+
+    .cards {
+        width: 75%;
+    }
+
+    .gift-cards {
+        width: 70%;
+    }
+
+    .message {
+        width: 70%;
+    }
+}
+
+
+/* ===================================== */
+/* SMALL LAPTOPS (992px - 1199px) */
+/* ===================================== */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .cards {
+        width: 85%;
+    }
+
+    .gift-cards {
+        width: 80%;
+    }
+
+    .message {
+        width: 80%;
+    }
+
+    .home-img {
+        height: 320px;
+    }
+
+    .cel-img {
+        height: 380px;
+    }
+    .message{
+        height: 50%;
+    }
+}
+
+
+/* ===================================== */
+/* TABLETS (768px - 991px) */
+/* ===================================== */
+@media (min-width: 768px) and (max-width: 991px) {
+
+    section {
+        flex-direction: column;
+        height: auto;
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .home-left,
+    .home-right,
+    .cel-left,
+    .cel-right {
+        width: 100%;
+    }
+
+    .cards {
+        flex-direction: column;
+        width: 100%;
+        gap: 30px;
+    }
+
+    .card {
+        width: 70%;
+    }
+
+    .message {
+        flex-direction: column;
+        width: 85%;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ===================================== */
+/* LARGE MOBILE (576px - 767px) */
+/* ===================================== */
+@media (min-width: 576px) and (max-width: 767px) {
+
+    .head {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .home-right h1 {
+        font-size: 30px;
+    }
+
+    .home-img {
+        height: 250px;
+    }
+
+    .cel-img {
+        height: 280px;
+    }
+
+    .gift-cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .gifts {
+        width: 80%;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ===================================== */
+/* SMALL MOBILE (0px - 575px) */
+/* ===================================== */
+@media (min-width: 0px) and (max-width: 575px) {
+    #home{
+        justify-content: space-between;
+    }
+    .home-right{
+        width: 30%;
+    }
+    .home-right h1 {
+        font-size: 18px;
+    } 
+
+    .home-right p {
+        font-size: 11px;
+    }
+
+    .home-img {
+        height: 140px;
+    }
+
+    .cel-img {
+        height: 200px;
+    }
+
+    .img {
+        height: 130px;
+        width: 130px;
+    }
+
+    .message {
+        width: 95%;
+        /* flex-direction: column; */
+        text-align: center;
+    }
+
+    .message-img {
+        height: 140px;
+    }
+    .message h1{
+        margin: 0px;
+        /* padding-top: 0px; */
+    }
+    .btn-1{
+        margin: 0px;
+
+    }
+    .btn-2{
+        margin: 0px;
+        padding: 12px;
+    }
+
+    .ornament {
+        height: 70px;
+    }
+}
